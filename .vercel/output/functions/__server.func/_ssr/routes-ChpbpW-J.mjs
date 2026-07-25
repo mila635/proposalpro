@@ -4,7 +4,7 @@ import { _ as Calendar, a as Search, c as List, d as FileText, f as FileDown, g 
 import { t as createClient } from "../_libs/supabase__supabase-js.mjs";
 import { n as clsx, t as cva } from "../_libs/class-variance-authority+clsx.mjs";
 import { t as twMerge } from "../_libs/tailwind-merge.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-B58IuauB.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-ChpbpW-J.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var import_react_dom = require_react_dom();
@@ -161,7 +161,7 @@ function Dialog({ open, onClose, children, className }) {
 			document.body.style.overflow = "";
 		};
 	}, [open, onClose]);
-	if (!open) return null;
+	if (!open || typeof document === "undefined") return null;
 	return (0, import_react_dom.createPortal)(/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		className: "fixed inset-0 z-50 flex items-center justify-center",
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
